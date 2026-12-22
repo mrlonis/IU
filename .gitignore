@@ -7,4 +7,9 @@
 *.exe
 .suo
 *.iml
+
+# macOS
 .DS_Store
+
+# Xcode
+**/xcuserdata
